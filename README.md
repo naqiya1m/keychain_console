@@ -5,9 +5,9 @@ The apps include: photos, memory game, tamagotchi, and snake. The microcontrolle
 
 Parts:
 
-raspberry pi pico w
-1.54' LCD screen
-three buttons 
-Protoboard
+- raspberry pi pico w
+- 1.54' LCD screen
+- three buttons 
+- protoboard
 
 Software was vibe-coded using Codex on the Arduino IDE in C++ and most of the graphics were hand-drawn
